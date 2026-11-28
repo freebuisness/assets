@@ -8093,6 +8093,17 @@
     "special": [
       "emulator", 
       "n64"
+    ],
+  {
+    "id": 887,
+    "name": "Pokemon Crystal",
+    "cover": "{COVER_URL}/887.png",
+    "url": "{HTML_URL}/887.html",
+    "author": "Nintendo",
+    "authorLink": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Crystal_Version",
+    "special": [
+      "emulator", 
+      "gb"
     ]
   }
 ]
