@@ -8154,5 +8154,173 @@
       "emulator", 
       "nds"
     ]
+  },
+  {
+    "id": 892,
+    "name": "F-Zero X",
+    "cover": "{COVER_URL}/892.png",
+    "url": "{HTML_URL}/892.html",
+    "author": "Nintendo",
+    "authorLink": "https://en.wikipedia.org/wiki/F-Zero_X",
+    "special": [
+      "emulator", 
+      "n64"
+    ]
+  },
+  {
+    "id": 893,
+    "name": "115 in 1",
+    "cover": "{COVER_URL}/893.png",
+    "url": "{HTML_URL}/893.html",
+    "author": "Super Vision",
+    "authorLink": "https://bootleggames.fandom.com/wiki/Supervision_115-in-1",
+    "special": [
+      "emulator", 
+      "nes"
+    ]
+  },
+  {
+    "id": 894,
+    "name": "Mario Kart DS CTGP Nitro",
+    "cover": "{COVER_URL}/894.png",
+    "url": "{HTML_URL}/894.html",
+    "author": "Nintendo/CTGP Nitro Team",
+    "authorLink": "https://wiki.dshack.org/wiki/CTGP%20Nitro",
+    "special": [
+      "emulator", 
+      "nds"
+    ]
+  },
+  {
+    "id": 895,
+    "name": "Pokemon Crystal Clear",
+    "cover": "{COVER_URL}/895.png",
+    "url": "{HTML_URL}/895.html",
+    "author": "ShockSlayer",
+    "authorLink": "https://shockslayer.com",
+    "special": [
+      "emulator", 
+      "gb"
+    ]
+  },
+  {
+    "id": 896,
+    "name": "Pokemon Prism",
+    "cover": "{COVER_URL}/896.png",
+    "url": "{HTML_URL}/896.html",
+    "author": "Rainbow Devs",
+    "authorLink": "https://rainbowdevs.com/title/prism/",
+    "special": [
+      "emulator", 
+      "gb"
+    ]
+  },
+  {
+    "id": 897,
+    "name": "Pokemon Unbound",
+    "cover": "{COVER_URL}/897.png",
+    "url": "{HTML_URL}/897.html",
+    "author": "Skeli",
+    "authorLink": "https://www.pokecommunity.com/threads/pok%C3%A9mon-unbound-completed.382178/",
+    "special": [
+      "emulator", 
+      "gb"
+    ]
+  },
+  {
+    "id": 898,
+    "name": "Earthbound",
+    "cover": "{COVER_URL}/898.png",
+    "url": "{HTML_URL}/898.html",
+    "author": "HAL Laboratory",
+    "authorLink": "https://wikibound.info/wiki/WikiBound",
+    "special": [
+      "emulator", 
+      "snes"
+    ]
+  },
+  {
+    "id": 899,
+    "name": "Ape Escape",
+    "cover": "{COVER_URL}/899.png",
+    "url": "{HTML_URL}/899.html",
+    "author": "Japan Studio",
+    "authorLink": "https://en.wikipedia.org/wiki/Ape_Escape",
+    "special": [
+      "emulator", 
+      "PS1"
+    ]
+  },
+  {
+    "id": 900,
+    "name": "NBA Jam Tournament Edition",
+    "cover": "{COVER_URL}/900.png",
+    "url": "{HTML_URL}/900.html",
+    "author": "Midway",
+    "authorLink": "https://en.wikipedia.org/wiki/NBA_Jam_(1993_video_game)#Tournament_Edition",
+    "special": [
+      "emulator", 
+      "Arcade"
+    ]
+  },
+  {
+    "id": 901,
+    "name": "Ultimate Mortal Kombat 3",
+    "cover": "{COVER_URL}/901.png",
+    "url": "{HTML_URL}/901.html",
+    "author": "Midway",
+    "authorLink": "https://en.wikipedia.org/wiki/Ultimate_Mortal_Kombat_3",
+    "special": [
+      "emulator", 
+      "Arcade"
+    ]
+  },
+  {
+    "id": 902,
+    "name": "Marvel vs Capcom Clash of Super Heroes",
+    "cover": "{COVER_URL}/902.png",
+    "url": "{HTML_URL}/902.html",
+    "author": "Capcom",
+    "authorLink": "https://en.wikipedia.org/wiki/Marvel_vs._Capcom:_Clash_of_Super_Heroes",
+    "special": [
+      "emulator", 
+      "Arcade"
+    ]
+  },
+  {
+    "id": 903,
+    "name": "Pokemon Radical Red",
+    "cover": "{COVER_URL}/903.png",
+    "url": "{HTML_URL}/903.html",
+    "author": "Soupercell, koala4",
+    "authorLink": "https://pokemon-fan-game.fandom.com/wiki/Pok%C3%A9mon_Radical_Red",
+    "special": [
+      "emulator", 
+      "gba"
+    ]
+  },
+  {
+    "id": 904,
+    "name": "Sonic Classics",
+    "cover": "{COVER_URL}/904.png",
+    "url": "{HTML_URL}/904.html",
+    "author": "Sega",
+    "authorLink": "https://sonic.fandom.com/wiki/Sonic_Compilation",
+    "special": [
+      "emulator", 
+      "genesis"
+    ]
+  },
+  {
+    "id": 905,
+    "name": "Sonic Megamix",
+    "cover": "{COVER_URL}/905.png",
+    "url": "{HTML_URL}/905.html",
+    "author": "Team Megamix",
+    "authorLink": "https://www.headcannon.com/TeamMegamix/index.php?p=mm_home",
+    "special": [
+      "emulator", 
+      "genesis"
+    ]
   }
 ]
