@@ -8325,11 +8325,11 @@
   },
   {
     "id": 906,
-    "name": "Pokemon Emerald Quest",
+    "name": "Pokemon Emerald Crest",
     "cover": "{COVER_URL}/906.png",
     "url": "{HTML_URL}/906.html",
-    "author": "Nintendo",
-    "authorLink": "https://nintendo.com",
+    "author": "ThatSimpleDev",
+    "authorLink": "https://romhackstudios.github.io/",
     "special": [
       "emulator", 
       "gba"
@@ -8340,8 +8340,8 @@
     "name": "Pokemon Gaia",
     "cover": "{COVER_URL}/907.png",
     "url": "{HTML_URL}/907.html",
-    "author": "Nintendo",
-    "authorLink": "https://nintendo.com",
+    "author": "Spherical Ice",
+    "authorLink": "https://pokemongaia.com/",
     "special": [
       "emulator", 
       "gba"
@@ -8369,6 +8369,7 @@
       "emulator",
       "arcade"
     ],
+  },
   {
     "id": 910,
     "name": "Famidash B-Sides",
@@ -8380,6 +8381,7 @@
       "emulator",
       "nes"
     ],
+  },
   {
     "id": 911,
     "name": "Famidash C-Sides",
@@ -8391,6 +8393,7 @@
       "emulator",
       "nes"
     ],
+  },
   {
     "id": 912,
     "name": "Super Mario All Stars NES",
@@ -8402,6 +8405,7 @@
       "emulator",
       "nes"
     ],
+  },
   {
     "id": 913,
     "name": "Super Mario Bros 3mix",
@@ -8413,6 +8417,7 @@
       "emulator",
       "nes"
     ],
+  },
   {
     "id": 914,
     "name": "Metroid",
@@ -8424,6 +8429,7 @@
       "emulator",
       "nes"
     ],
+  },
   {
     "id": 915,
     "name": "Famidash D-Sides",
@@ -8553,6 +8559,18 @@
     "special": [
       "emulator",
       "flash"
+    ]
+  },
+  {
+    "id": 926,
+    "name": "Super Mario World 100 Rooms of Enemies",
+    "cover": "{COVER_URL}/926.png",
+    "url": "{HTML_URL}/926.html",
+    "author": "Daizo Dee Von",
+    "authorLink": "https://sneslab.net/wiki/100_Rooms_of_Enemies",
+    "special": [
+      "emulator",
+      "snes"
     ]
   }
 ]
